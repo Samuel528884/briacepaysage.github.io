@@ -18,8 +18,8 @@ body {
 .site-header {
   display: flex;
   align-items: center;
-  justify-content: space-between;
-  gap: 1.5rem;
+  justify-content: flex-start;
+  gap: 1.25rem;
   padding: 1rem clamp(1.25rem, 5vw, 4rem);
   background: #fff;
   box-shadow: 0 2px 12px rgb(32 52 43 / 8%);
@@ -37,10 +37,12 @@ body {
 }
 
 .dropdown summary {
-  padding: 0.65rem 0.9rem;
+  display: grid;
+  width: 2.75rem;
+  height: 2.75rem;
+  place-items: center;
   border-radius: 0.5rem;
   color: #244b38;
-  font-weight: 650;
   cursor: pointer;
   list-style: none;
 }
@@ -53,13 +55,39 @@ body {
 .dropdown[open] summary,
 .dropdown summary:focus-visible {
   background: #eaf4f8;
+  outline-color: #315d43;
+}
+
+.menu-icon {
+  display: grid;
+  gap: 5px;
+  width: 1.35rem;
+}
+
+.menu-icon span {
+  display: block;
+  height: 2px;
+  border-radius: 2px;
+  background: currentColor;
+}
+
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
 }
 
 .dropdown-list {
   position: absolute;
   z-index: 1;
   top: calc(100% + 0.35rem);
-  right: 0;
+  left: 0;
   min-width: 11rem;
   margin: 0;
   padding: 0.4rem;

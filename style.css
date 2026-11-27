@@ -195,6 +195,36 @@ h1 {
   line-height: 1.6;
 }
 
+.garden-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 1.25rem;
+  margin-top: 2rem;
+}
+
+.garden-gallery figure {
+  overflow: hidden;
+  margin: 0;
+  border: 1px solid #d5e5e9;
+  border-radius: 0.75rem;
+  background: #fff;
+  box-shadow: 0 4px 14px rgb(32 52 43 / 7%);
+}
+
+.garden-gallery img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: #dcebe6;
+}
+
+.garden-gallery figcaption {
+  padding: 0.9rem 1rem;
+  color: #52665b;
+  line-height: 1.5;
+}
+
 @media (max-width: 480px) {
   .site-header {
     padding-inline: 1rem;

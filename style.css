@@ -88,7 +88,9 @@ body {
   z-index: 1;
   top: calc(100% + 0.35rem);
   left: 0;
-  min-width: 11rem;
+  width: max-content;
+  min-width: min(11rem, calc(100vw - 2rem));
+  max-width: calc(100vw - 2rem);
   margin: 0;
   padding: 0.4rem;
   border: 1px solid #d5e5e9;
@@ -104,6 +106,7 @@ body {
   border-radius: 0.4rem;
   color: #20342b;
   text-decoration: none;
+  overflow-wrap: anywhere;
 }
 
 .dropdown-list a:hover,

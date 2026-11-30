@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#eaf4f8">
+  <title>Contact et demande de devis | Briac Paysage</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav aria-label="Navigation principale">
+      <details class="dropdown">
+        <summary aria-label="Ouvrir le menu"><span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span><span class="visually-hidden">Menu</span></summary>
+        <ul class="dropdown-list">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="competences.html">Compétences</a></li>
+          <li><a href="images.html">Images</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </details>
+    </nav>
+    <a class="brand" href="index.html">Briac Paysage</a>
+  </header>
+
+  <main class="content contact-page">
+    <p class="eyebrow">Parlons de votre projet</p>
+    <h1>Contact et demande de devis</h1>
+    <p class="intro">Décrivez votre projet d’aménagement paysager et laissez vos coordonnées pour préparer votre demande de devis.</p>
+
+    <form class="contact-form">
+      <div class="form-grid">
+        <div class="form-field">
+          <label for="nom">Nom <span aria-hidden="true">*</span></label>
+          <input id="nom" name="nom" type="text" autocomplete="family-name" required>
+        </div>
+        <div class="form-field">
+          <label for="prenom">Prénom <span aria-hidden="true">*</span></label>
+          <input id="prenom" name="prenom" type="text" autocomplete="given-name" required>
+        </div>
+        <div class="form-field">
+          <label for="telephone">Numéro de téléphone <span aria-hidden="true">*</span></label>
+          <input id="telephone" name="telephone" type="tel" autocomplete="tel" required>
+        </div>
+        <div class="form-field">
+          <label for="email">Adresse mail <span aria-hidden="true">*</span></label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="form-field form-field-wide">
+          <label for="adresse">Adresse du chantier <span aria-hidden="true">*</span></label>
+          <input id="adresse" name="adresse" type="text" autocomplete="street-address" required>
+        </div>
+        <div class="form-field form-field-wide">
+          <label for="demande">Votre demande d’aménagement <span aria-hidden="true">*</span></label>
+          <textarea id="demande" name="demande" rows="6" placeholder="Ex. création d’un massif, plantation d’une haie, entretien du jardin…" required></textarea>
+        </div>
+      </div>
+      <p class="form-note"><span aria-hidden="true">*</span> Champs obligatoires. Vos coordonnées sont demandées uniquement pour traiter votre demande de devis. N’indiquez pas d’informations sensibles.</p>
+      <p class="form-note form-notice"><strong>À savoir :</strong> le formulaire n’est pas encore relié à un service d’envoi. Les informations saisies ne sont pas transmises. Il faudra configurer une adresse de contact ou un service de formulaire pour recevoir les demandes.</p>
+      <button class="button" type="button" disabled>Envoyer ma demande</button>
+    </form>
+  </main>
+</body>
+</html>

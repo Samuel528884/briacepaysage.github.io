@@ -171,16 +171,21 @@ h1 {
   display: inline-block;
   margin-top: 1rem;
   padding: 0.85rem 1.2rem;
+  border: 0;
   border-radius: 0.55rem;
   background: #315d43;
   color: #fff;
+  font: inherit;
   font-weight: 650;
   text-decoration: none;
 }
 
 .button:hover,
-.button:focus-visible {
-  background: #244b38;
+.button:focus-visible { background: #244b38; }
+
+.button:disabled {
+  background: #87988d;
+  cursor: not-allowed;
 }
 
 .skills-list {
@@ -233,6 +238,65 @@ h1 {
   line-height: 1.5;
 }
 
+.contact-page { max-width: 46rem; }
+
+.contact-form {
+  margin-top: 2rem;
+  padding: clamp(1.2rem, 4vw, 2rem);
+  border: 1px solid #d5e5e9;
+  border-radius: 1rem;
+  background: rgb(255 255 255 / 88%);
+  box-shadow: 0 8px 24px rgb(32 52 43 / 7%);
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.2rem;
+}
+
+.form-field { display: grid; gap: 0.45rem; }
+.form-field-wide { grid-column: 1 / -1; }
+
+.form-field label {
+  color: #244b38;
+  font-weight: 650;
+}
+
+.form-field label span,
+.form-note > span { color: #a33a32; }
+
+.form-field input,
+.form-field textarea {
+  width: 100%;
+  padding: 0.8rem 0.9rem;
+  border: 1px solid #aebfba;
+  border-radius: 0.5rem;
+  background: #fff;
+  color: #20342b;
+  font: inherit;
+}
+
+.form-field textarea { resize: vertical; }
+
+.form-field input:focus,
+.form-field textarea:focus {
+  border-color: #315d43;
+  outline: 3px solid rgb(49 93 67 / 18%);
+}
+
+.form-note {
+  color: #52665b;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.form-notice {
+  padding: 0.9rem 1rem;
+  border-left: 4px solid #47765a;
+  background: #eef5f0;
+}
+
 @media (max-width: 720px) {
   .hero {
     grid-template-columns: 1fr;
@@ -246,6 +310,11 @@ h1 {
   }
 
   .hero-plant img { aspect-ratio: 4 / 3; }
+}
+
+@media (max-width: 520px) {
+  .form-grid { grid-template-columns: 1fr; }
+  .form-field-wide { grid-column: auto; }
 }
 
 @media (max-width: 480px) {

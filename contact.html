@@ -29,7 +29,11 @@
     <h1>Contact et demande de devis</h1>
     <p class="intro">Décrivez votre projet d’aménagement paysager et laissez vos coordonnées pour préparer votre demande de devis.</p>
 
-    <form class="contact-form">
+    <form class="contact-form" action="https://formsubmit.co/samuel.bource@briace.org" method="POST">
+      <input type="hidden" name="_subject" value="Nouvelle demande de devis — Briac Paysage">
+      <input type="hidden" name="_captcha" value="false">
+      <input type="hidden" name="_template" value="table">
+
       <div class="form-grid">
         <div class="form-field">
           <label for="nom">Nom <span aria-hidden="true">*</span></label>
@@ -56,9 +60,8 @@
           <textarea id="demande" name="demande" rows="6" placeholder="Ex. création d’un massif, plantation d’une haie, entretien du jardin…" required></textarea>
         </div>
       </div>
-      <p class="form-note"><span aria-hidden="true">*</span> Champs obligatoires. Vos coordonnées sont demandées uniquement pour traiter votre demande de devis. N’indiquez pas d’informations sensibles.</p>
-      <p class="form-note form-notice"><strong>À savoir :</strong> le formulaire n’est pas encore relié à un service d’envoi. Les informations saisies ne sont pas transmises. Il faudra configurer une adresse de contact ou un service de formulaire pour recevoir les demandes.</p>
-      <button class="button" type="button" disabled>Envoyer ma demande</button>
+      <p class="form-note"><span aria-hidden="true">*</span> Champs obligatoires.</p>
+      <button class="button" type="submit">Envoyer ma demande</button>
     </form>
   </main>
 </body>

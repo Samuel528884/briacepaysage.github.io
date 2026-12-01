@@ -315,6 +315,32 @@ h1 {
   background: #eef5f0;
 }
 
+.reviews-panel {
+  margin-top: 2rem;
+  padding: clamp(1.2rem, 4vw, 2rem);
+  border: 1px solid #d5e5e9;
+  border-radius: 1rem;
+  background: rgb(255 255 255 / 88%);
+  box-shadow: 0 8px 24px rgb(32 52 43 / 7%);
+}
+
+.reviews-panel h2 {
+  margin: 0;
+  color: #244b38;
+  font-size: clamp(1.4rem, 4vw, 1.8rem);
+}
+
+.reviews-panel > p {
+  color: #52665b;
+  line-height: 1.6;
+}
+
+.review-login-note {
+  padding: 0.9rem 1rem;
+  border-left: 4px solid #47765a;
+  background: #eef5f0;
+}
+
 @media (max-width: 720px) {
   .hero {
     grid-template-columns: 1fr;

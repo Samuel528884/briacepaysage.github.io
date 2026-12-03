@@ -3,67 +3,36 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#eaf4f8">
-  <title>Contact et demande de devis | Briac Paysage</title>
+  <meta name="theme-color" content="#183b2b">
+  <meta name="description" content="Contactez Briac Paysage pour parler de votre projet d’aménagement ou d’entretien paysager.">
+  <title>Contact &amp; devis | Briac Paysage</title>
   <link rel="stylesheet" href="style.css">
 </head>
-<body>
+<body class="inner-page">
   <header class="site-header">
-    <nav aria-label="Navigation principale">
-      <details class="dropdown">
-        <summary aria-label="Ouvrir le menu"><span class="menu-icon" aria-hidden="true"><span></span><span></span><span></span></span><span class="visually-hidden">Menu</span></summary>
-        <ul class="dropdown-list">
-          <li><a href="index.html">Accueil</a></li>
-          <li><a href="competences.html">Compétences</a></li>
-          <li><a href="images.html">Images</a></li>
-          <li><a href="avis.html">Avis</a></li>
-          <li><a href="contact.html" aria-current="page">Contact</a></li>
-        </ul>
-      </details>
-    </nav>
-    <a class="brand" href="index.html">Briac Paysage</a>
-    <a class="contact-cta" href="contact.html" aria-current="page">Demander un devis</a>
+    <a class="brand" href="index.html" aria-label="Briac Paysage — accueil"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M25 5C14 5 7 10 7 19c0 4 3 7 7 7 9 0 12-10 11-21Z"/><path d="M6 27c4-7 9-11 16-15"/></svg></span><span>Briac <span class="brand-light">Paysage</span></span></a>
+    <nav class="main-nav" aria-label="Navigation principale"><a href="index.html">Accueil</a><a href="competences.html">Prestations</a><a href="images.html">Réalisations</a><a href="avis.html">Avis</a><a href="contact.html" aria-current="page">Contact</a></nav>
+    <a class="contact-cta" href="contact.html">Parler de mon projet <span aria-hidden="true">↗</span></a>
   </header>
-
-  <main class="content contact-page">
-    <p class="eyebrow">Parlons de votre projet</p>
-    <h1>Contact et demande de devis</h1>
-    <p class="intro">Décrivez votre projet d’aménagement paysager et laissez vos coordonnées pour préparer votre demande de devis.</p>
-
-    <form class="contact-form" action="https://formsubmit.co/samuel.bource@briace.org" method="POST">
-      <input type="hidden" name="_subject" value="Nouvelle demande de devis — Briac Paysage">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_template" value="table">
-
-      <div class="form-grid">
-        <div class="form-field">
-          <label for="nom">Nom <span aria-hidden="true">*</span></label>
-          <input id="nom" name="nom" type="text" autocomplete="family-name" required>
+  <main>
+    <section class="inner-hero contact-hero" aria-labelledby="page-title"><span class="inner-orb inner-orb-a" aria-hidden="true"></span><span class="inner-orb inner-orb-b" aria-hidden="true"></span><p class="eyebrow"><span class="eyebrow-icon" aria-hidden="true">✳</span> Parlons de votre projet</p><h1 id="page-title">Votre idée est là.<br><em>Faisons-la pousser.</em></h1><p class="inner-lead">Décrivez-nous votre projet paysager et laissez vos coordonnées. Nous reviendrons vers vous pour préparer la suite.</p><a class="button button-primary" href="#formulaire">Écrire un message <span aria-hidden="true">↓</span></a></section>
+    <section class="contact-layout" id="formulaire" aria-label="Formulaire de demande de devis">
+      <aside class="contact-aside"><span class="contact-aside-orb" aria-hidden="true"></span><span class="contact-aside-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><path d="M24 40V24M24 31c-10 0-14-5-14-14 9 0 14 4 14 13Zm0-8c0-10 5-15 15-15 0 10-5 15-15 15Z"/></svg></span><p class="eyebrow">Un premier pas</p><h2>Quelques mots suffisent pour commencer.</h2><p>Plantations, entretien, aménagement ou simple question : partagez ce que vous avez en tête.</p><div class="contact-promise"><span aria-hidden="true">✓</span> Votre demande est transmise directement à Briac Paysage.</div></aside>
+      <form class="contact-form" action="https://formsubmit.co/samuel.bource@briace.org" method="POST">
+        <input type="hidden" name="_subject" value="Nouvelle demande de devis — Briac Paysage"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_template" value="table">
+        <div class="form-title"><span class="eyebrow-icon" aria-hidden="true">✿</span><div><p class="eyebrow">Demande de contact</p><h2>Racontez-nous votre projet</h2></div></div>
+        <div class="form-grid">
+          <div class="form-field"><label for="nom">Nom <span aria-hidden="true">*</span></label><input id="nom" name="nom" type="text" autocomplete="family-name" required></div>
+          <div class="form-field"><label for="prenom">Prénom <span aria-hidden="true">*</span></label><input id="prenom" name="prenom" type="text" autocomplete="given-name" required></div>
+          <div class="form-field"><label for="telephone">Téléphone <span aria-hidden="true">*</span></label><input id="telephone" name="telephone" type="tel" autocomplete="tel" required></div>
+          <div class="form-field"><label for="email">Adresse e-mail <span aria-hidden="true">*</span></label><input id="email" name="email" type="email" autocomplete="email" required></div>
+          <div class="form-field form-field-wide"><label for="adresse">Adresse du chantier <span aria-hidden="true">*</span></label><input id="adresse" name="adresse" type="text" autocomplete="street-address" required></div>
+          <div class="form-field form-field-wide"><label for="demande">Votre projet <span aria-hidden="true">*</span></label><textarea id="demande" name="demande" rows="6" placeholder="Ex. création d’un massif, plantation d’une haie, entretien du jardin…" required></textarea></div>
         </div>
-        <div class="form-field">
-          <label for="prenom">Prénom <span aria-hidden="true">*</span></label>
-          <input id="prenom" name="prenom" type="text" autocomplete="given-name" required>
-        </div>
-        <div class="form-field">
-          <label for="telephone">Numéro de téléphone <span aria-hidden="true">*</span></label>
-          <input id="telephone" name="telephone" type="tel" autocomplete="tel" required>
-        </div>
-        <div class="form-field">
-          <label for="email">Adresse mail <span aria-hidden="true">*</span></label>
-          <input id="email" name="email" type="email" autocomplete="email" required>
-        </div>
-        <div class="form-field form-field-wide">
-          <label for="adresse">Adresse du chantier <span aria-hidden="true">*</span></label>
-          <input id="adresse" name="adresse" type="text" autocomplete="street-address" required>
-        </div>
-        <div class="form-field form-field-wide">
-          <label for="demande">Votre demande d’aménagement <span aria-hidden="true">*</span></label>
-          <textarea id="demande" name="demande" rows="6" placeholder="Ex. création d’un massif, plantation d’une haie, entretien du jardin…" required></textarea>
-        </div>
-      </div>
-      <p class="form-note"><span aria-hidden="true">*</span> Champs obligatoires.</p>
-      <button class="button" type="submit">Envoyer ma demande</button>
-    </form>
+        <p class="form-note"><span aria-hidden="true">*</span> Champs obligatoires.</p><button class="button button-primary" type="submit">Envoyer ma demande <span aria-hidden="true">→</span></button>
+      </form>
+    </section>
   </main>
+  <footer class="site-footer"><a class="brand brand-footer" href="index.html"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M25 5C14 5 7 10 7 19c0 4 3 7 7 7 9 0 12-10 11-21Z"/><path d="M6 27c4-7 9-11 16-15"/></svg></span><span>Briac <span class="brand-light">Paysage</span></span></a><p>Aménagement &amp; entretien paysager</p><a class="footer-contact" href="contact.html"><span class="footer-mail-icon" aria-hidden="true">✉</span> Une question ? Contactez-nous <span aria-hidden="true">→</span></a></footer>
 </body>
 </html>
